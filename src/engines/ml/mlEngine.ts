@@ -15,14 +15,15 @@ export function getLoadedModel(): ModelArtifact | null {
 }
 
 export async function loadLocalModel(): Promise<ModelArtifact | null> {
-  if (loadAttempted) return cachedModel;
-  loadAttempted = true;
+  if (cachedModel) return cachedModel;
   try {
-    const res = await fetch('/models/scam_classifier_v1.json', { cache: 'force-cache' });
+    const res = await fetch('/models/scam_classifier_v1.json', { cache: 'no-cache' });
     if (!res.ok) return null;
     const artifact = (await res.json()) as ModelArtifact;
+    if (!artifact || !Array.isArray(artifact.vocab) || !artifact.metrics?.test) return null;
     cachedModel = artifact;
     vocabIndexMap = new Map(artifact.vocab.map((term, idx) => [term, idx]));
+    loadAttempted = true;
     return artifact;
   } catch {
     return null;

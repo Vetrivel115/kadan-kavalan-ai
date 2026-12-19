@@ -44,14 +44,14 @@ export function DashboardPage() {
 
   // Donut data: real IndexedDB scan distribution when available; otherwise synthetic benchmark test split (labeled)
   const usingBenchmarkDonut = scans.length === 0 && Boolean(model);
-  const donutData = useMemo(() => {
+  const donutLegendData = useMemo(() => {
     if (scans.length > 0) {
       return [
         { name: 'High Risk', value: highRiskCount, color: '#E879F9' },
         { name: 'Medium Risk', value: mediumRiskCount, color: '#A855F7' },
         { name: 'Low Risk', value: lowRiskCount, color: '#34D399' },
         { name: 'Inconclusive', value: inconclusiveCount, color: '#6366F1' },
-      ].filter((d) => d.value > 0);
+      ];
     }
     if (model) {
       return [
@@ -59,10 +59,12 @@ export function DashboardPage() {
         { name: 'True Neg', value: model.metrics.test.tn, color: '#6366F1' },
         { name: 'False Pos', value: model.metrics.test.fp, color: '#A855F7' },
         { name: 'False Neg', value: model.metrics.test.fn, color: '#FB7185' },
-      ].filter((d) => d.value > 0);
+      ];
     }
     return [];
   }, [scans.length, highRiskCount, mediumRiskCount, lowRiskCount, inconclusiveCount, model]);
+
+  const donutData = useMemo(() => donutLegendData.filter((d) => d.value > 0), [donutLegendData]);
 
   const donutTotal = donutData.reduce((acc, d) => acc + d.value, 0);
 
@@ -157,7 +159,7 @@ export function DashboardPage() {
           <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-indigo-300">
             <Cpu className="h-4 w-4" />
           </div>
-          <p className="mt-3 text-xs font-medium text-slate-400">Model F1 (Synthetic Test)</p>
+          <p className="mt-3 text-xs font-medium text-slate-400">ML F1 (Synthetic Test)</p>
           <div className="mt-1.5 flex items-baseline gap-2.5">
             <span className="text-3xl font-bold tabular-nums text-white">
               {model ? `${(model.metrics.test.f1 * 100).toFixed(1)}%` : '—'}
@@ -233,7 +235,7 @@ export function DashboardPage() {
             </div>
 
             <div className="w-full space-y-2.5 text-xs">
-              {donutData.map((d) => (
+              {donutLegendData.map((d) => (
                 <div key={d.name} className="flex items-center justify-between">
                   <span className="flex items-center gap-2 text-slate-300">
                     <span
@@ -272,7 +274,7 @@ export function DashboardPage() {
 
           <div className="mt-4 h-48">
             <ResponsiveContainer width="100%" height="100%">
-              <AreaChart data={trendData} margin={{ top: 8, right: 12, left: -18, bottom: 0 }}>
+              <AreaChart data={trendData} margin={{ top: 8, right: 24, left: -12, bottom: 0 }}>
                 <defs>
                   <linearGradient id="orcaVioletGrad" x1="0" y1="0" x2="0" y2="1">
                     <stop offset="0%" stopColor="#8B5CF6" stopOpacity={0.5} />
@@ -285,7 +287,7 @@ export function DashboardPage() {
                 </defs>
                 <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.06)" vertical={false} />
                 <XAxis dataKey="label" tick={{ fill: '#8B8AA3', fontSize: 11 }} axisLine={false} tickLine={false} />
-                <YAxis domain={[0, 100]} tick={{ fill: '#8B8AA3', fontSize: 11 }} axisLine={false} tickLine={false} />
+                <YAxis domain={usingBenchmarkChart ? [85, 100] : [0, 100]} tick={{ fill: '#8B8AA3', fontSize: 11 }} axisLine={false} tickLine={false} />
                 <Tooltip
                   contentStyle={{
                     backgroundColor: '#181429',

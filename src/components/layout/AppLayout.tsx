@@ -64,7 +64,7 @@ export function AppLayout({ children }: { children: ReactNode }) {
       </div>
 
       {/* Navigation links */}
-      <nav className="flex-1 space-y-0.5 overflow-y-auto px-3 py-2" aria-label="Main navigation">
+      <nav className="flex-1 space-y-0.5 overflow-y-auto px-3 py-1" aria-label="Main navigation">
         {NAV_ITEMS.map((item) => {
           const Icon = item.icon;
           const active = item.to === '/' ? location.pathname === '/' : location.pathname.startsWith(item.to);
@@ -74,7 +74,7 @@ export function AppLayout({ children }: { children: ReactNode }) {
               to={item.to}
               onClick={onNavigate}
               className={cn(
-                'relative flex items-center gap-3 rounded-xl px-3 py-2 text-[13px] font-medium transition',
+                'relative flex items-center gap-2.5 rounded-xl px-3 py-1.5 text-[12.5px] font-medium transition',
                 active
                   ? 'bg-nav-active text-white shadow-[0_0_24px_-6px_rgba(139,92,246,0.65)] ring-1 ring-inset ring-royal-400/30'
                   : 'text-slate-400 hover:bg-white/[0.04] hover:text-slate-100'

@@ -65,12 +65,18 @@ export const useAppStore = create<AppState>((set, get) => ({
   initialize: async () => {
     if (get().initialized) return;
 
-    const [scans, reports, learningProgress, model] = await Promise.all([
+    const [scansRes, reportsRes, progressRes, modelRes] = await Promise.allSettled([
       loadScans(80),
       loadReports(),
       loadLearningProgress(),
       loadLocalModel(),
     ]);
+
+    const scans = scansRes.status === 'fulfilled' ? scansRes.value : [];
+    const reports = reportsRes.status === 'fulfilled' ? reportsRes.value : [];
+    const learningProgress =
+      progressRes.status === 'fulfilled' ? progressRes.value : DEFAULT_LEARNING_PROGRESS;
+    const model = modelRes.status === 'fulfilled' ? modelRes.value : null;
 
     set({
       initialized: true,
