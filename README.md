@@ -6,7 +6,7 @@
 </div>
 
 > **Live Deployment URL:** `[Pending Vercel deployment — configure after GitHub push]`  
-> **GitHub Repository:** `https://github.com/<your-username>/kadan-kavalan-ai`
+> **GitHub Repository:** `https://github.com/Vetrivel115/kadan-kavalan-ai`
 
 ---
 
