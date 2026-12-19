@@ -1,0 +1,10 @@
+services:
+  loanshield-metadata-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    environment:
+      - PYTHONDONTWRITEBYTECODE=1

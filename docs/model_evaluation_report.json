@@ -1,0 +1,88 @@
+{
+  "modelVersion": "loanshield-tfidf-lr-1.0.0",
+  "algorithm": "TF-IDF (1-2 ngrams, sublinear TF) + L2 Logistic Regression",
+  "trainedAt": "2026-12-19T15:15:11.635917+00:00",
+  "notice": "Trained and evaluated strictly on SYNTHETIC hackathon messages. Metrics do NOT represent real-world fraud detection accuracy.",
+  "vocabSize": 900,
+  "threshold": 0.6,
+  "splitCounts": {
+    "train": 174,
+    "val": 34,
+    "test": 34
+  },
+  "validationMetrics": {
+    "total": 34,
+    "tp": 17,
+    "tn": 17,
+    "fp": 0,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "falsePositiveRate": 0.0
+  },
+  "testMetrics": {
+    "total": 34,
+    "tp": 17,
+    "tn": 16,
+    "fp": 1,
+    "fn": 0,
+    "accuracy": 0.9706,
+    "precision": 0.9444,
+    "recall": 1.0,
+    "f1": 0.9714,
+    "falsePositiveRate": 0.0588,
+    "avgLatencyMs": 0.0028
+  },
+  "testByLanguage": {
+    "en": {
+      "total": 14,
+      "tp": 7,
+      "tn": 6,
+      "fp": 1,
+      "fn": 0,
+      "accuracy": 0.9286,
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.9333,
+      "falsePositiveRate": 0.1429
+    },
+    "mixed": {
+      "total": 4,
+      "tp": 2,
+      "tn": 2,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "falsePositiveRate": 0.0
+    },
+    "ta": {
+      "total": 8,
+      "tp": 4,
+      "tn": 4,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "falsePositiveRate": 0.0
+    },
+    "tanglish": {
+      "total": 8,
+      "tp": 4,
+      "tn": 4,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "falsePositiveRate": 0.0
+    }
+  }
+}

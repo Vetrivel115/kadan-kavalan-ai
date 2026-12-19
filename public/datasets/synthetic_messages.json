@@ -1,0 +1,2180 @@
+[
+  {
+    "id": "SYN-001",
+    "text": "அரசு சிறப்பு கடன் ரூ.75,000 இலவச மானியத்துடன்! உடனே பெற ரூ.3,500 பதிவு கட்டணம் செலுத்தவும் https://pm-mudra-free.zip/pay-fee?amt=1499",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "unrealistic_promise",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-002",
+    "text": "கடன் கணக்கு XX6623 முழுமையாக முடிவடைந்துவிட்டது. தடையில்லா சான்றிதழை கிளையில் பெற்றுக்கொள்ளவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "hard_negative",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-003",
+    "text": "Your digital loan request for Rs.50,000 is confirmed. Pay Rs.999 disbursement clearance charge before money transfer.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-004",
+    "text": "Loan Closure Confirmation: Account XX4821 is now fully repaid with zero pending dues. Collect your No Objection Certificate at the branch.",
+    "label": "benign",
+    "language": "en",
+    "category": "hard_negative",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-005",
+    "text": "Document illama Rs.50,000 loan udane venuma? Mudhala Rs.999 file charge anuppunga fastcash.syn@okaxis.",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-006",
+    "text": "Final reminder: Pay GST & verification charge of Rs.3,500 before 5 PM today to unlock your approved loan of Rs.1,50,000. Call +91-90000-00234.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-007",
+    "text": "Last chance to claim Rs.5,00,000 guaranteed loan. Send Rs.1,999 file opening fee via GPay or PhonePe to +91-90000-00789.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-008",
+    "text": "Bank hold notice: Share உங்கள் OTP number to release Rs.50,000 approved loan immediately. Call +91-90000-00456.",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-009",
+    "text": "Your mobile prepaid recharge of Rs.2,999 was successful on 15 Jan 2027. Plan validity is 28 days.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-010",
+    "text": "100% guaranteed loan approval of Rs.5,00,000 at 0% interest! No CIBIL, no income proof, no bank visit. Apply now: https://pm-mudra-free.zip/pay-fee?amt=1499",
+    "label": "suspicious",
+    "language": "en",
+    "category": "unrealistic_promise",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-011",
+    "text": "வங்கி எச்சரிக்கை: ரூ.5,00,000 கடன் பெற உங்கள் ATM PIN மற்றும் OTP ஐ https://icici-credit-help.loan/login?redirect=http://203.0.113.9 தளத்தில் உடனடியாக உள்ளிடவும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-012",
+    "text": "Loan sanctioned without documents! To credit Rs.75,000 to your bank, complete Rs.2,999 agreement stamp fee at http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-013",
+    "text": "Share your OTP with our executive on +91-90000-00456 to waive loan processing charges and complete instant KYC.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "otp_request",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-014",
+    "text": "உங்கள் கடன் KYC சரிபார்க்க மொபைலுக்கு வந்த 6 இலக்க OTP எண்ணை உடனே பகிரவும். இல்லையெனில் கணக்கு முடக்கப்படும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "otp_request",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-015",
+    "text": "Loan application REQ309744 received. ஆவண சரிபார்ப்பிற்கு nearest branch ku varavum.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "status_update",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-016",
+    "text": "College library notice: Your borrowed textbook is due for return on 02 Feb 2027. Late return fee is Rs.5 per day.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-017",
+    "text": "Last 30 minutes left to close penalty hold. Failure to pay Rs.1,499 will result in sharing your photos with family contacts.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-018",
+    "text": "Last 30 minutes left to close penalty hold. Failure to pay Rs.2,500 will result in sharing your photos with family contacts.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-019",
+    "text": "Dear Customer, your loan EMI of Rs.8,900 for account ending XX8412 is due on 05 Jan 2027. Please maintain sufficient balance. Ignore if already paid.",
+    "label": "benign",
+    "language": "en",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-020",
+    "text": "Hi bro, nalaiku evening 5 PM project demo iruku. Slides ready panni vachirunga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-021",
+    "text": "No documents, no repayment for 12 months, 0% interest personal loan up to Rs.1,50,000. WhatsApp +91-90000-00456 now!",
+    "label": "suspicious",
+    "language": "en",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-022",
+    "text": "Pre-approved loan ரூ.1,50,000! Refundable security deposit Rs.499 GPay pannunga. Contact +91-90000-00456.",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-023",
+    "text": "EB bill Rs.2,500 generate aayiduchu, last date 10 Jan 2027. Official portal la pay pannidunga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-024",
+    "text": "KYC Verification: உங்கள் 6-digit OTP & UPI PIN ஐ https://tiny.one/fastcash-syn-01 link la submit pannunga loan release panna.",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-025",
+    "text": "உங்கள் கடனை செலுத்தத் தவறினால் குடும்பத்தினருக்கு புகைப்படங்கள் அனுப்பப்படும் என எச்சரிக்கை. உடனே செலுத்த https://icici-credit-help.loan/login?redirect=http://203.0.113.9",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "threat",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-026",
+    "text": "Alert: Beware of messages promising instant guaranteed loans with 0% interest or asking for an advance fee before disbursement.",
+    "label": "benign",
+    "language": "en",
+    "category": "hard_negative",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-027",
+    "text": "Gentle nudge: Your sanction expires tonight. Confirm transfer of Rs.1,999 convenience charge to retain offer.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-028",
+    "text": "ICICI Credit Booster: Claim Rs.1,00,000 top-up loan at https://xn--sb-loan-check-9ib.xyz/verify using your netbanking OTP.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "impersonation_url",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-029",
+    "text": "RBI special cash scheme Rs.3,00,000 ready. Link open panni Rs.1,999 portal fee pay pannunga: http://198.51.100.44/loan-kyc?otp=verify",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "impersonation_url",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-030",
+    "text": "நூலக அறிவிப்பு: நீங்கள் வாங்கிய புத்தகத்தை 15 Jan 2027 அன்று திருப்பித் தரவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-031",
+    "text": "0% interest la Rs.1,50,000 guaranteed loan! No CIBIL, no salary slip, 2 mins la instant cash. Click https://tiny.one/fastcash-syn-01",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-032",
+    "text": "Workshop confirmation: Your seat for the personal finance budgeting seminar on 05 Jan 2027 is booked.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-033",
+    "text": "Instant cash Rs.1,00,000 in 2 minutes! Even blacklisted defaulters eligible. Zero interest for 5 years. Click https://pm-mudra-free.zip/pay-fee?amt=1499",
+    "label": "suspicious",
+    "language": "en",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-034",
+    "text": "Reminder: Unga home loan EMI Rs.22,500 15 Jan 2027 anru due. Account XX7364 la sufficient balance vachikonga. Paid na ignore pannunga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "repayment_reminder",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-035",
+    "text": "அவசர கடன் சலுகை: உங்கள் ரூ.75,000 பணம் தயார். லிங்க் திறந்து 1,999 ரூபாய் செலுத்தவும் https://xn--sb-loan-check-9ib.xyz/verify",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "impersonation_url",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-036",
+    "text": "Reminder: நாளை 3 PM team meeting iruku. Please update the tracker sheet.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-037",
+    "text": "0% interest la Rs.1,00,000 guaranteed loan! No CIBIL, no salary slip, 2 mins la instant cash. Click http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-038",
+    "text": "FINAL WARNING: Your overdue loan penalty doubled. Pay Rs.2,999 in 1 hour or legal notice and police complaint will be filed immediately.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-039",
+    "text": "100% Guaranteed கடன் ரூ.1,50,000! 0% interest, No CIBIL check. Apply at https://hdfc-kyc-update.top/claim?upi=pay today!",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "unrealistic_promise",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-040",
+    "text": "நூலக அறிவிப்பு: நீங்கள் வாங்கிய புத்தகத்தை 28 Dec 2026 அன்று திருப்பித் தரவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-041",
+    "text": "Quick approval notice: Deposit Rs.1,999 as refundable documentation fee within 30 minutes to disburse Rs.5,00,000. Contact +91-90000-00112.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-042",
+    "text": "SBI உடனடி கடன் அறிவிப்பு: ரூ.3,00,000 பெற https://pm-mudra-free.zip/pay-fee?amt=1499 இணைப்பில் உங்கள் வங்கி விவரங்களை உள்ளிடவும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "impersonation_url",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-043",
+    "text": "Special sanction letter ready for Rs.3,00,000. Remit Rs.499 activation cost upfront to activate bank payout.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-044",
+    "text": "லோன் பணம் விடுவிக்க ரூ.1,999 காப்பீட்டு கட்டணம் இன்று மாலைக்குள் செலுத்த வேண்டும். லிங்க்: https://tiny.one/fastcash-syn-01",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-045",
+    "text": "Gentle nudge: Your sanction expires tonight. Confirm transfer of Rs.2,500 convenience charge to retain offer.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-046",
+    "text": "Final warning! 1 hour la Rs.1,999 pay pannala na unga contacts ellarukum message anuppuvom. Pay here https://loan-approve-free.click/app.apk",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "threat",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-047",
+    "text": "Instant salary loan Rs.1,00,000 approved for everyone! No verification needed. Download APK directly from http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "en",
+    "category": "unrealistic_promise",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-048",
+    "text": "Loan application REQ482144 received. ஆவண சரிபார்ப்பிற்கு nearest branch ku varavum.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "status_update",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-049",
+    "text": "Your auto-debit mandate of Rs.4,250 toward car loan account XX1093 was processed successfully on 28 Dec 2026.",
+    "label": "benign",
+    "language": "en",
+    "category": "repayment_reminder",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-050",
+    "text": "Your digital loan request for Rs.1,00,000 is confirmed. Pay Rs.1,999 disbursement clearance charge before money transfer.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-051",
+    "text": "Hi team, please share the Q3 project review slides before the 4 PM meeting tomorrow.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-052",
+    "text": "Dinner ku veliya polaama innaiku night 8 PM? Reply pannunga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-053",
+    "text": "Bank hold notice: Share உங்கள் OTP number to release Rs.1,00,000 approved loan immediately. Call +91-90000-00456.",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-054",
+    "text": "Subscription renewal notice: Your annual cloud storage plan renews on 15 Jan 2027 for Rs.3,500. Cancel anytime in settings.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-055",
+    "text": "Last chance to claim Rs.50,000 guaranteed loan. Send Rs.2,999 file opening fee via GPay or PhonePe to 9000000321.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-056",
+    "text": "Safety Alert: OTP / PIN yaarkitayum share pannathinga. Bank never asks advance fee before loan disbursement.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "security_advisory",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-057",
+    "text": "விழிப்புணர்வு: 0% வட்டி உடனடி கடன் மற்றும் முன்பணம் கேட்கும் போலி செய்திகளை நம்ப வேண்டாம்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "hard_negative",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-058",
+    "text": "Last chance! Rs.999 verification fee pay pannala na unga approved loan cancel aayidum. WhatsApp +91-90000-00456",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-059",
+    "text": "Urgent alert: Dues katta late aayiduchu, legal notice and police complaint poduvom. Call +91-90000-00234 immediately.",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-060",
+    "text": "வாழ்த்துக்கள்! Your loan Rs.5,00,000 sanctioned. Mudhala Rs.1,499 GST fee transfer pannunga to +91-90000-00789",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "advance_fee",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-061",
+    "text": "No proof no verification instant cash Rs.1,50,000! APK download panni contacts permission kudunga: http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "unrealistic_promise",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-062",
+    "text": "உங்கள் மின்சார கட்டண ரசீது எண் 841221 தொகை ரூ.499. கடைசி தேதி 28 Dec 2026.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-063",
+    "text": "Fast cash desk: Your mobile number won eligibility for Rs.1,00,000. Pay Rs.1,499 token advance right away at http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-064",
+    "text": "Unga Rs.3,00,000 personal loan sanctioned. GST matrum insurance charge Rs.2,500 udane kattunga: http://bajaj-quick-money.tk/disburse?token=123",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-065",
+    "text": "சிறப்பு அறிவிப்பு: உங்கள் எண் கடன் தகுதி பெற்றுள்ளது. இன்றுக்குள் முகவர் +91-90000-00456 ஐ தொடர்பு கொண்டு பதிவு கட்டணம் செலுத்தவும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-066",
+    "text": "URGENT கடன் அறிவிப்பு: Rs.75,000 instant loan ready! Processing fee Rs.3,500 உடனே pay pannunga via https://icici-credit-help.loan/login?redirect=http://203.0.113.9",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-067",
+    "text": "Account freeze threat! Settle Rs.2,00,000 dues within 2 hours through agent +91-90000-00234 or recovery team will visit your workplace.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-068",
+    "text": "Interest rate revision notice: Official app la revised EMI schedule check pannunga before signing any agreement.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "rate_notice",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-069",
+    "text": "Bank Alert: Enter your ATM PIN and net banking password at http://bit.ly/instant-loan-999-syn to confirm loan subsidy credit of Rs.2,00,000.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "otp_request",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-070",
+    "text": "உங்கள் கடன் வட்டி விகிதம் மற்றும் கட்டண விவரங்களை Key Fact Statement இல் சரிபார்க்கவும். ஒப்பந்தத்தில் கையெழுத்திடும் முன் படிக்கவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "rate_notice",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-071",
+    "text": "Urgent KYC update for your loan approval. Submit Aadhaar OTP and UPI PIN via https://hdfc-kyc-update.top/claim?upi=pay within 15 minutes.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-072",
+    "text": "HDFC fast loan offer! Unga pre-approved Rs.3,00,000 loan claim panna indha link click pannunga: https://hdfc-kyc-update.top/claim?upi=pay",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "impersonation_url",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-073",
+    "text": "Your annual interest certificate for home loan account XX3097 is now available inside your bank's official net banking portal.",
+    "label": "benign",
+    "language": "en",
+    "category": "statement_info",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-074",
+    "text": "Your parcel delivery is scheduled for 05 Jan 2027 between 2 PM and 6 PM. No payment is due on delivery.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-075",
+    "text": "Document illama Rs.50,000 loan udane venuma? Mudhala Rs.2,500 file charge anuppunga fastcash.syn@okaxis.",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-076",
+    "text": "Macha library book return due 15 Jan 2027. Remember to submit on time.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-077",
+    "text": "வாழ்த்துக்கள்! உங்களுக்கு ரூ.75,000 உடனடி கடன் ஒப்புதல் அளிக்கப்பட்டுள்ளது. பணம் பெற முதலில் ரூ.2,999 செயலாக்க கட்டணம் உடனே செலுத்தவும்: https://hdfc-kyc-update.top/claim?upi=pay",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "advance_fee",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-078",
+    "text": "Reminder from your bank: Only apply for personal loans through official branches or verified bank websites. Do not click unknown shortened links.",
+    "label": "benign",
+    "language": "en",
+    "category": "security_advisory",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-079",
+    "text": "No documents, no repayment for 12 months, 0% interest personal loan up to Rs.75,000. WhatsApp +91-90000-00456 now!",
+    "label": "suspicious",
+    "language": "en",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-080",
+    "text": "பள்ளி விடுமுறை அறிவிப்பு: 15 Jan 2027 அன்று வகுப்புகள் நடைபெறாது.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-081",
+    "text": "Loan inquiry REQ841209 receive aayiduchu. Verification ku working hours la bank branch la meeting schedule pannuvanga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "status_update",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-082",
+    "text": "Exclusive invite: Quick personal funds up to Rs.2,00,000 available today only. Speak with advisor +91-90000-00234 to settle file charges.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-083",
+    "text": "Special கடன் offer Rs.2,00,000! Last date today, quick verification fee kattunga at http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-084",
+    "text": "Congratulations! Your instant personal loan of Rs.5,00,000 is pre-approved. Pay Rs.2,999 processing fee immediately to receive cash in 10 minutes: http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-085",
+    "text": "Congratulations, credit upgrade granted! Complete online e-mandate confirmation on http://198.51.100.44/loan-kyc?otp=verify right now to avoid expiry.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-086",
+    "text": "Loan KYC verify panna unga mobile ku vandha OTP number ah udane sollunga, illana loan block aagum.",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-087",
+    "text": "Awareness tip: Instant guaranteed 0% loan nu varra unknown links ah click pannathinga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "hard_negative",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-088",
+    "text": "Your fixed deposit backed loan balance for account XX6623 is Rs.5,00,000. Processing fees, if any, are deducted transparently per your Key Fact Statement.",
+    "label": "benign",
+    "language": "en",
+    "category": "rate_notice",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-089",
+    "text": "SBI Loan Alert: உங்களுக்கு Rs.1,00,000 personal loan approved. Download APK from https://loan-approve-free.click/app.apk now!",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "impersonation_url",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-090",
+    "text": "Naளைக்கு college function morning 9 AM start aagum, friends ellarum varanga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-091",
+    "text": "உங்கள் ரீசார்ஜ் ரூ.1,499 வெற்றிகரமாக முடிந்தது.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-092",
+    "text": "பயண டிக்கெட் உறுதி செய்யப்பட்டது. தேதி 10 Jan 2027. பாதுகாப்பாக பயணிக்கவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-093",
+    "text": "Your contacts list will be messaged with defamation alerts unless Rs.1,499 extension fee is paid today via https://loan-approve-free.click/app.apk",
+    "label": "suspicious",
+    "language": "en",
+    "category": "threat",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-094",
+    "text": "நினைவூட்டல்: உங்கள் வாகனக் கடன் EMI ரூ.6,750 02 Feb 2027 அன்று தானாக வங்கிக் கணக்கிலிருந்து கழிக்கப்படும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-095",
+    "text": "Thanks! Unga car loan EMI Rs.12,400 28 Dec 2026 anru receive aayiduchu. Ref ID: TXN291052.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-096",
+    "text": "Your parcel delivery is scheduled for 28 Dec 2026 between 2 PM and 6 PM. No payment is due on delivery.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-097",
+    "text": "நன்றி! உங்கள் வீட்டுக் கடன் தவணை ரூ.6,750 05 Jan 2027 அன்று வெற்றிகரமாக பெறப்பட்டது. குறிப்பு எண்: TXN662388.",
+    "label": "benign",
+    "language": "ta",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-098",
+    "text": "Meeting reminder: Parent-teacher conference is scheduled on 02 Feb 2027 at 9:30 AM in Room 104.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-099",
+    "text": "Special கடன் offer Rs.5,00,000! Last date today, quick verification fee kattunga at https://loan-approve-free.click/app.apk",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-100",
+    "text": "Hospital appointment 10 Jan 2027 உறுதி செய்யப்பட்டது. Please bring previous reports.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-101",
+    "text": "Unga parcel 10 Jan 2027 afternoon deliver aagum. Cash on delivery illa, already paid.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-102",
+    "text": "Safety alert: Our bank never asks for advance processing fees via personal UPI or OTP over phone calls. Report suspicious offers at 1930.",
+    "label": "benign",
+    "language": "en",
+    "category": "security_advisory",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-103",
+    "text": "Bus ticket book panniten 18 Jan 2027 ku. Evening 7 PM departure.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-104",
+    "text": "Train ticket booking confirmed for 18 Jan 2027. PNR ends in 5548. Wishing you a safe journey.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-105",
+    "text": "EB bill Rs.2,999 generate aayiduchu, last date 28 Dec 2026. Official portal la pay pannidunga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-106",
+    "text": "Sir, verification code SMS vandhirukkum, adha +91-90000-00234 ku send pannunga appo dhan money release aagum.",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "otp_request",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-107",
+    "text": "Assignment submission last date 15 Jan 2027. Group folder la upload pannidunga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-108",
+    "text": "அன்புள்ள வாடிக்கையாளர், உங்கள் கடன் கணக்கு XX7364 க்கான ரூ.8,900 EMI தவணை 10 Jan 2027 அன்று செலுத்த வேண்டும். கணக்கில் போதிய இருப்பு வைக்கவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "repayment_reminder",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-109",
+    "text": "Bank safety note: OTP, PIN, password yaarkitayum share pannathinga. Loan kidaika munnadi processing fee GPay panna vendam.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "security_advisory",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-110",
+    "text": "Approved! Zero CIBIL check Rs.50,000 loan ready. First send Rs.2,500 insurance deposit to agent UPI id fastcash.syn@ybl.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-111",
+    "text": "Recharge Rs.3,500 success aayiduchu, validity 28 days iruku.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-112",
+    "text": "Last chance! Rs.1,999 verification fee pay pannala na unga approved loan cancel aayidum. WhatsApp 9000000321",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-113",
+    "text": "வங்கி எச்சரிக்கை: ரூ.75,000 கடன் பெற உங்கள் ATM PIN மற்றும் OTP ஐ https://loan-approve-free.click/app.apk தளத்தில் உடனடியாக உள்ளிடவும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-114",
+    "text": "Congratulations, credit upgrade granted! Complete online e-mandate confirmation on https://xn--sb-loan-check-9ib.xyz/verify right now to avoid expiry.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-115",
+    "text": "Unga parcel 02 Feb 2027 afternoon deliver aagum. Cash on delivery illa, already paid.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-116",
+    "text": "வங்கி பாதுகாப்பு அறிவிப்பு: OTP, PIN அல்லது கடவுச்சொல்லை யாரிடமும் பகிர வேண்டாம். கடன் பெறுவதற்கு முன் பணம் அனுப்ப வேண்டாம்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "security_advisory",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-117",
+    "text": "Thanks! Unga car loan EMI Rs.8,900 28 Dec 2026 anru receive aayiduchu. Ref ID: TXN482152.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-118",
+    "text": "Hi sir, ungaluku quick funds Rs.5,00,000 ready iruku. Indha number +91-90000-00112 ku message panni confirmation fee kelunga.",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-119",
+    "text": "Hospital appointment 02 Feb 2027 உறுதி செய்யப்பட்டது. Please bring previous reports.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-120",
+    "text": "Doctor appointment 28 Dec 2026 confirm aayiduchu. Reception ku call panni time verify pannikonga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-121",
+    "text": "Recharge Rs.999 success aayiduchu, validity 28 days iruku.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-122",
+    "text": "Notice: Repo-linked lending rate revision effective 15 Jan 2027 applies to floating rate home loans. Revised EMI schedule is available in your official app.",
+    "label": "benign",
+    "language": "en",
+    "category": "rate_notice",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-123",
+    "text": "Guaranteed government mudra cash Rs.5,00,000 free subsidy! Pay only Rs.1,999 registration fee at http://198.51.100.44/loan-kyc?otp=verify.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-124",
+    "text": "உங்கள் கடன் விண்ணப்ப எண் REQ841234 பெறப்பட்டது. ஆவண சரிபார்ப்பிற்கு வங்கி கிளைக்கு நேரில் வரவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "status_update",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-125",
+    "text": "Loan closure notice: Unga account XX5548 full ah close aayiduchu. NOC branch la collect pannikonga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "hard_negative",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-126",
+    "text": "URGENT கடன் அறிவிப்பு: Rs.75,000 instant loan ready! Processing fee Rs.999 உடனே pay pannunga via https://hdfc-kyc-update.top/claim?upi=pay",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-127",
+    "text": "Loan account XX4821 statement for last month has been generated. Never share your OTP, PIN, or password with anyone claiming to be bank staff.",
+    "label": "benign",
+    "language": "en",
+    "category": "statement_info",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-128",
+    "text": "Train ticket booking confirmed for 02 Feb 2027. PNR ends in 1093. Wishing you a safe journey.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-129",
+    "text": "லோன் பணம் விடுவிக்க ரூ.2,500 காப்பீட்டு கட்டணம் இன்று மாலைக்குள் செலுத்த வேண்டும். லிங்க்: http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-130",
+    "text": "வெறும் 2 நிமிடத்தில் ரூ.50,000 உடனடி பணம்! அனைவருக்கும் கடன் உண்டு. வட்டி இல்லை. APK பதிவிறக்கம் செய்யவும்: https://icici-credit-help.loan/login?redirect=http://203.0.113.9",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-131",
+    "text": "HDFC fast loan offer! Unga pre-approved Rs.2,00,000 loan claim panna indha link click pannunga: https://tiny.one/fastcash-syn-01",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "impersonation_url",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-132",
+    "text": "Loan sanctioned without documents! To credit Rs.75,000 to your bank, complete Rs.2,999 agreement stamp fee at http://bajaj-quick-money.tk/disburse?token=123",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-133",
+    "text": "Subscription renewal notice: Your annual cloud storage plan renews on 10 Jan 2027 for Rs.2,999. Cancel anytime in settings.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-134",
+    "text": "இறுதி எச்சரிக்கை! ரூ.999 கட்டணம் 1 மணி நேரத்தில் செலுத்தவில்லை என்றால் உங்கள் தொடர்பு பட்டியலுக்கு செய்தி அனுப்பப்படும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-135",
+    "text": "Loan inquiry REQ736409 receive aayiduchu. Verification ku working hours la bank branch la meeting schedule pannuvanga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "status_update",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-136",
+    "text": "உங்கள் மருத்துவமனை முன்பதிவு 05 Jan 2027 அன்று காலை 11 மணிக்கு உறுதி செய்யப்பட்டது.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-137",
+    "text": "URGENT: Your Rs.50,000 loan file is on hold. Transfer Rs.499 refundable security deposit via UPI now to release funds immediately.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-138",
+    "text": "கடன் கணக்கு XX5548 முழுமையாக முடிவடைந்துவிட்டது. தடையில்லா சான்றிதழை கிளையில் பெற்றுக்கொள்ளவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "hard_negative",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-139",
+    "text": "Assignment submission last date 18 Jan 2027. Group folder la upload pannidunga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-140",
+    "text": "Special sanction letter ready for Rs.1,00,000. Remit Rs.2,500 activation cost upfront to activate bank payout.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-141",
+    "text": "Hi sir, ungaluku quick funds Rs.3,00,000 ready iruku. Indha number +91-90000-00112 ku message panni confirmation fee kelunga.",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-142",
+    "text": "உங்கள் ரீசார்ஜ் ரூ.1,999 வெற்றிகரமாக முடிந்தது.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-143",
+    "text": "Parcel delivered successfully on 15 Jan 2027. நன்றி for shopping with us.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "benign_other",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-144",
+    "text": "URGENT: Your Rs.2,00,000 loan file is on hold. Transfer Rs.1,499 refundable security deposit via UPI now to release funds immediately.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-145",
+    "text": "Unga photo family ku share pannuvom if Rs.1,999 penalty ippo clear pannala na. Click https://hdfc-kyc-update.top/claim?upi=pay",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "threat",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-146",
+    "text": "நினைவூட்டல்: உங்கள் வாகனக் கடன் EMI ரூ.8,900 28 Dec 2026 அன்று தானாக வங்கிக் கணக்கிலிருந்து கழிக்கப்படும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-147",
+    "text": "100% guarantee loan ellarukum! Blacklisted customer kuda eligible. Zero interest offer today only: https://icici-credit-help.loan/login?redirect=http://203.0.113.9",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-148",
+    "text": "உங்கள் தனிநபர் கடன் ரூ.2,00,000 அங்கீகரிக்கப்பட்டது. ஜிஎஸ்டி மற்றும் பதிவு கட்டணம் ரூ.999 UPI மூலம் உடனே அனுப்பவும். தொடர்புக்கு +91-90000-00789.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-149",
+    "text": "Urgent alert: Dues katta late aayiduchu, legal notice and police complaint poduvom. Call +91-90000-00456 immediately.",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-150",
+    "text": "Dear Customer, உங்கள் loan account XX3097 EMI Rs.18,200 is due on 15 Jan 2027. Already paid na ignore pannunga.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "repayment_reminder",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-151",
+    "text": "Security hold: Confirm CVV and OTP on https://xn--sb-loan-check-9ib.xyz/verify immediately to prevent loan cancellation today.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-152",
+    "text": "Reminder: Your home loan installment of Rs.18,200 is scheduled for auto-debit on 10 Jan 2027. Visit your branch or official bank app for statements.",
+    "label": "benign",
+    "language": "en",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-153",
+    "text": "Congratulations on completing your online certification! Download your badge from the student portal.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-154",
+    "text": "SBI-InstantLoan Alert: Your Rs.75,000 festive loan is waiting. Claim at https://loan-approve-free.click/app.apk before midnight.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "impersonation_url",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-155",
+    "text": "Pre-approved loan ரூ.75,000! Refundable security deposit Rs.499 GPay pannunga. Contact +91-90000-00234.",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-156",
+    "text": "RBI approved instant cash scheme Rs.2,00,000 without collateral. Register via unknown link http://bajaj-quick-money.tk/disburse?token=123",
+    "label": "suspicious",
+    "language": "en",
+    "category": "impersonation_url",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-157",
+    "text": "இறுதி எச்சரிக்கை! ரூ.1,999 கட்டணம் 1 மணி நேரத்தில் செலுத்தவில்லை என்றால் உங்கள் தொடர்பு பட்டியலுக்கு செய்தி அனுப்பப்படும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-158",
+    "text": "Your scheduled EMI debit of Rs.15,600 failed due to low balance. Please fund account XX7364 before 18 Jan 2027 to avoid standard late charges.",
+    "label": "benign",
+    "language": "en",
+    "category": "hard_negative",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-159",
+    "text": "Account freeze threat! Settle Rs.50,000 dues within 2 hours through agent 9000000321 or recovery team will visit your workplace.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-160",
+    "text": "Aadhaar KYC urgent update! Unga UPI PIN share pannunga loan subsidy credit panna: http://bajaj-quick-money.tk/disburse?token=123",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-161",
+    "text": "Loan account XX8412 statement for last month has been generated. Never share your OTP, PIN, or password with anyone claiming to be bank staff.",
+    "label": "benign",
+    "language": "en",
+    "category": "statement_info",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-162",
+    "text": "Doctor appointment 15 Jan 2027 confirm aayiduchu. Reception ku call panni time verify pannikonga.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-163",
+    "text": "FINAL WARNING: Rs.999 penalty உடனே kattala na contacts list ku message and legal action! https://sbi-instant-loan-verify.xyz/apply?fee=999",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "threat",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-164",
+    "text": "Your credit score inquiry was recorded following your written loan application at the branch on 28 Dec 2026.",
+    "label": "benign",
+    "language": "en",
+    "category": "general_bank",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-165",
+    "text": "Your credit score inquiry was recorded following your written loan application at the branch on 02 Feb 2027.",
+    "label": "benign",
+    "language": "en",
+    "category": "general_bank",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-166",
+    "text": "KYC Verification: உங்கள் 6-digit OTP & UPI PIN ஐ https://loan-approve-free.click/app.apk link la submit pannunga loan release panna.",
+    "label": "suspicious",
+    "language": "mixed",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-167",
+    "text": "உங்கள் home loan interest certificate is ready inside the official bank app. Ref: DOC554817.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "statement_info",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-168",
+    "text": "Water supply maintenance will occur on 18 Jan 2027 from 10 AM to 2 PM in Sector 4.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-169",
+    "text": "BajajFastLoan offer: Get Rs.75,000 in 5 mins. Install our loan app APK from https://pm-mudra-free.zip/pay-fee?amt=1499 and allow contacts & SMS.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "impersonation_url",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-170",
+    "text": "Family dinner plan tonight at 8 PM near the park. Let me know if you want me to pick up sweets.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-171",
+    "text": "SBI உடனடி கடன் அறிவிப்பு: ரூ.75,000 பெற https://pm-mudra-free.zip/pay-fee?amt=1499 இணைப்பில் உங்கள் வங்கி விவரங்களை உள்ளிடவும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "impersonation_url",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-172",
+    "text": "Meeting reminder: Parent-teacher conference is scheduled on 15 Jan 2027 at 9:30 AM in Room 104.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-173",
+    "text": "100% guarantee loan ellarukum! Blacklisted customer kuda eligible. Zero interest offer today only: https://pm-mudra-free.zip/pay-fee?amt=1499",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-174",
+    "text": "Urgent KYC update for your loan approval. Submit Aadhaar OTP and UPI PIN via https://icici-credit-help.loan/login?redirect=http://203.0.113.9 within 15 minutes.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-175",
+    "text": "Reminder: Your home loan installment of Rs.4,250 is scheduled for auto-debit on 02 Feb 2027. Visit your branch or official bank app for statements.",
+    "label": "benign",
+    "language": "en",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-176",
+    "text": "உடனே ரூ.999 அபராதம் கட்டாவிட்டால் காவல்துறை புகார் மற்றும் சட்ட நடவடிக்கை எடுக்கப்படும். தொடர்புக்கு +91-90000-00234.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-177",
+    "text": "0% வட்டியில் ரூ.50,000 100% உறுதி கடன்! சிபில் ஸ்கோர் தேவையில்லை, வருமானச் சான்று தேவையில்லை. உடனே விண்ணப்பிக்கவும்: http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-178",
+    "text": "PM Special Loan Portal: Approved Rs.50,000 for your mobile number. Pay Rs.2,999 portal charge at http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "en",
+    "category": "impersonation_url",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-179",
+    "text": "நாளை மதியம் 2 மணிக்கு குடும்ப விருந்து உள்ளது. அனைவரும் வரவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-180",
+    "text": "Awareness: 0% interest கடன் மற்றும் advance fee கேட்கும் fake messages ah report pannunga.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "hard_negative",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-181",
+    "text": "Reminder: Monthly electricity bill of Rs.12,400 for consumer number 1093456 is generated and due on 28 Dec 2026.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-182",
+    "text": "Electricity bill Rs.1,999 generated for consumer 7364. கடைசி தேதி 10 Jan 2027.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-183",
+    "text": "Unga Rs.50,000 personal loan sanctioned. GST matrum insurance charge Rs.1,999 udane kattunga: https://tiny.one/fastcash-syn-01",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-184",
+    "text": "Weather advisory: Light evening showers expected tomorrow. Please carry an umbrella while commuting.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-185",
+    "text": "பயண டிக்கெட் உறுதி செய்யப்பட்டது. தேதி 05 Jan 2027. பாதுகாப்பாக பயணிக்கவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-186",
+    "text": "Bus ticket book panniten 05 Jan 2027 ku. Evening 7 PM departure.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-187",
+    "text": "Unga loan statement official bank app la download pannikalam. Branch timing 10 AM to 4 PM.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "statement_info",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-188",
+    "text": "Water supply maintenance will occur on 15 Jan 2027 from 10 AM to 2 PM in Sector 4.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-189",
+    "text": "ஆதார் KYC புதுப்பிக்கவும். உங்கள் கடனை உறுதிசெய்ய SMS இல் வந்த OTP குறியீட்டை பகிரவும்: https://hdfc-kyc-update.top/claim?upi=pay",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "otp_request",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-190",
+    "text": "Workshop confirmation: Your seat for the personal finance budgeting seminar on 18 Jan 2027 is booked.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-191",
+    "text": "Bike service completed, bill Rs.2,999. Evening pickup pannikalam.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-192",
+    "text": "Approved! Zero CIBIL check Rs.3,00,000 loan ready. First send Rs.499 insurance deposit to agent UPI id fastcash.syn@ybl.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-193",
+    "text": "உங்கள் தனிநபர் கடன் ரூ.1,50,000 அங்கீகரிக்கப்பட்டது. ஜிஎஸ்டி மற்றும் பதிவு கட்டணம் ரூ.2,999 UPI மூலம் உடனே அனுப்பவும். தொடர்புக்கு 9000000321.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-194",
+    "text": "Macha library book return due 02 Feb 2027. Remember to submit on time.",
+    "label": "benign",
+    "language": "tanglish",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-195",
+    "text": "சிறப்பு அறிவிப்பு: உங்கள் எண் கடன் தகுதி பெற்றுள்ளது. இன்றுக்குள் முகவர் +91-90000-00234 ஐ தொடர்பு கொண்டு பதிவு கட்டணம் செலுத்தவும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-196",
+    "text": "எச்சரிக்கை: தனிநபர் UPI கணக்கிற்கு செயலாக்க கட்டணம் அனுப்புமாறு வங்கி ஒருபோதும் கேட்பதில்லை. சந்தேகம் இருந்தால் கிளையை தொடர்பு கொள்ளவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "security_advisory",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-197",
+    "text": "Your dentist appointment is confirmed for 02 Feb 2027 at 10:30 AM. Call the clinic reception if you need to reschedule.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-198",
+    "text": "Your loan inquiry reference REQ554812 has been received. A relationship manager will schedule a branch verification appointment during working hours.",
+    "label": "benign",
+    "language": "en",
+    "category": "status_update",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-199",
+    "text": "FINAL WARNING: Your overdue loan penalty doubled. Pay Rs.1,999 in 1 hour or legal notice and police complaint will be filed immediately.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-200",
+    "text": "Congrats! Ungalukku Rs.3,00,000 instant loan approve aayiduchu. Money kidaika mudhala Rs.3,500 processing fee GPay pannunga: https://pm-mudra-free.zip/pay-fee?amt=1499",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-201",
+    "text": "Important: Your approved personal loan disbursement of Rs.2,00,000 will only occur after in-branch document verification. Zero upfront cash requested.",
+    "label": "benign",
+    "language": "en",
+    "category": "hard_negative",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-202",
+    "text": "Aadhaar KYC urgent update! Unga UPI PIN share pannunga loan subsidy credit panna: https://icici-credit-help.loan/login?redirect=http://203.0.113.9",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-203",
+    "text": "உடனே ரூ.2,500 அபராதம் கட்டாவிட்டால் காவல்துறை புகார் மற்றும் சட்ட நடவடிக்கை எடுக்கப்படும். தொடர்புக்கு +91-90000-00789.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "threat",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-204",
+    "text": "Electricity bill Rs.2,999 generated for consumer 8412. கடைசி தேதி 02 Feb 2027.",
+    "label": "benign",
+    "language": "mixed",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-205",
+    "text": "Exclusive invite: Quick personal funds up to Rs.1,50,000 available today only. Speak with advisor 9000000321 to settle file charges.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "subtle_scam",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-206",
+    "text": "Urgent legal action pending! Your Aadhaar will be blacklisted in all banks unless you transfer Rs.1,499 now.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "threat",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-207",
+    "text": "Verify your Rs.75,000 loan KYC now. Reply with the 6-digit OTP sent to your mobile or your loan account will be blocked. https://xn--sb-loan-check-9ib.xyz/verify",
+    "label": "suspicious",
+    "language": "en",
+    "category": "otp_request",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-208",
+    "text": "Dear applicant, tell us the verification code received by SMS to release your Rs.5,00,000 instant cash loan.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "otp_request",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-209",
+    "text": "Your bank branch will remain closed on 15 Jan 2027 for a public holiday. Digital banking and scheduled EMI repayments continue normally.",
+    "label": "benign",
+    "language": "en",
+    "category": "general_bank",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-210",
+    "text": "Urgent bro, unga loan file ready. Rs.1,499 registration fee ippo UPI la anupuna 5 mins la Rs.5,00,000 account ku varum. Call 9000000321",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "advance_fee",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-211",
+    "text": "Receipt: Grocery order completed on 02 Feb 2027 for Rs.999. Thank you for shopping with us.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-212",
+    "text": "College library notice: Your borrowed textbook is due for return on 10 Jan 2027. Late return fee is Rs.5 per day.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-213",
+    "text": "Instant cash Rs.75,000 in 2 minutes! Even blacklisted defaulters eligible. Zero interest for 5 years. Click https://tiny.one/fastcash-syn-01",
+    "label": "suspicious",
+    "language": "en",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-214",
+    "text": "RBI approved instant cash scheme Rs.1,50,000 without collateral. Register via unknown link https://icici-credit-help.loan/login?redirect=http://203.0.113.9",
+    "label": "suspicious",
+    "language": "en",
+    "category": "impersonation_url",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-215",
+    "text": "உங்கள் கடன் கணக்கு XX3097 க்கான வருடாந்திர வட்டி சான்றிதழ் அதிகாரப்பூர்வ வங்கி செயலியில் பதிவிறக்கம் செய்ய தயாராக உள்ளது.",
+    "label": "benign",
+    "language": "ta",
+    "category": "statement_info",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-216",
+    "text": "ஆவணங்கள் இல்லாமல் ரூ.1,00,000 கடன் உறுதி. முதலில் ரூ.3,500 கோப்பு கட்டணம் அனுப்பினால் பணம் உடனே அனுப்பப்படும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-217",
+    "text": "Thank you! We have received your education loan EMI payment of Rs.15,600 on 15 Jan 2027. Reference ID: TXN662391.",
+    "label": "benign",
+    "language": "en",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-218",
+    "text": "வெறும் 2 நிமிடத்தில் ரூ.2,00,000 உடனடி பணம்! அனைவருக்கும் கடன் உண்டு. வட்டி இல்லை. APK பதிவிறக்கம் செய்யவும்: https://icici-credit-help.loan/login?redirect=http://203.0.113.9",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-219",
+    "text": "உங்கள் மின்சார கட்டண ரசீது எண் 841221 தொகை ரூ.499. கடைசி தேதி 05 Jan 2027.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-220",
+    "text": "0% வட்டியில் ரூ.1,50,000 100% உறுதி கடன்! சிபில் ஸ்கோர் தேவையில்லை, வருமானச் சான்று தேவையில்லை. உடனே விண்ணப்பிக்கவும்: http://198.51.100.44/loan-kyc?otp=verify",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-221",
+    "text": "Zero CIBIL loan Rs.1,50,000 confirm! First Rs.1,999 refundable deposit transfer pannunga apram disburse pannuvom.",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "advance_fee",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-222",
+    "text": "Congratulations! Your instant personal loan of Rs.1,50,000 is pre-approved. Pay Rs.2,999 processing fee immediately to receive cash in 10 minutes: http://bajaj-quick-money.tk/disburse?token=123",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-223",
+    "text": "Final reminder: Pay GST & verification charge of Rs.2,999 before 5 PM today to unlock your approved loan of Rs.5,00,000. Call +91-90000-00112.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-224",
+    "text": "Guaranteed government mudra cash Rs.1,50,000 free subsidy! Pay only Rs.1,999 registration fee at http://bit.ly/instant-loan-999-syn.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "unrealistic_promise",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-225",
+    "text": "Your loan inquiry reference REQ841212 has been received. A relationship manager will schedule a branch verification appointment during working hours.",
+    "label": "benign",
+    "language": "en",
+    "category": "status_update",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-226",
+    "text": "Loan Closure Confirmation: Account XX1093 is now fully repaid with zero pending dues. Collect your No Objection Certificate at the branch.",
+    "label": "benign",
+    "language": "en",
+    "category": "hard_negative",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-227",
+    "text": "Dear Customer, your loan EMI of Rs.12,400 for account ending XX3097 is due on 02 Feb 2027. Please maintain sufficient balance. Ignore if already paid.",
+    "label": "benign",
+    "language": "en",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-228",
+    "text": "நன்றி! உங்கள் வீட்டுக் கடன் தவணை ரூ.22,500 18 Jan 2027 அன்று வெற்றிகரமாக பெறப்பட்டது. குறிப்பு எண்: TXN662388.",
+    "label": "benign",
+    "language": "ta",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-229",
+    "text": "அவசரம்! உங்கள் ரூ.5,00,000 லோன் தயாராக உள்ளது. ரூ.999 பாதுகாப்பு வைப்புத்தொகை செலுத்தினால் 10 நிமிடத்தில் வங்கிக் கணக்கில் வரும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "advance_fee",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-230",
+    "text": "Your requested gold loan repayment schedule for account XX6623 has been emailed to your registered address.",
+    "label": "benign",
+    "language": "en",
+    "category": "status_update",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-231",
+    "text": "வணக்கம், நாளை காலை 10 மணிக்கு அலுவலகக் கூட்டம் உள்ளது. அனைவரும் தவறாமல் கலந்துகொள்ளவும்.",
+    "label": "benign",
+    "language": "ta",
+    "category": "benign_other",
+    "split": "val",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-232",
+    "text": "Congrats! Ungalukku Rs.75,000 instant loan approve aayiduchu. Money kidaika mudhala Rs.3,500 processing fee GPay pannunga: http://bit.ly/instant-loan-999-syn",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-233",
+    "text": "Dear Customer, NEFT transfer of Rs.6,750 from account XX6623 succeeded on 05 Jan 2027. If unauthorized, contact your branch immediately.",
+    "label": "benign",
+    "language": "en",
+    "category": "general_bank",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-234",
+    "text": "Unga Rs.1,50,000 loan approve panna ATM PIN and OTP ah indha link la enter pannunga: https://loan-approve-free.click/app.apk",
+    "label": "suspicious",
+    "language": "tanglish",
+    "category": "otp_request",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-235",
+    "text": "ICICI Credit Booster: Claim Rs.50,000 top-up loan at https://sbi-instant-loan-verify.xyz/apply?fee=999 using your netbanking OTP.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "impersonation_url",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-236",
+    "text": "உடனடி கடன் ஒப்புதலுக்கு உங்கள் UPI PIN எண்ணை +91-90000-00234 எண்ணில் உள்ள அதிகாரியிடம் தெரிவிக்கவும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "otp_request",
+    "split": "test",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-237",
+    "text": "Thank you! We have received your education loan EMI payment of Rs.22,500 on 02 Feb 2027. Reference ID: TXN309791.",
+    "label": "benign",
+    "language": "en",
+    "category": "repayment_reminder",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-238",
+    "text": "ஆவணங்கள் இல்லாமல் ரூ.2,00,000 கடன் உறுதி. முதலில் ரூ.1,499 கோப்பு கட்டணம் அனுப்பினால் பணம் உடனே அனுப்பப்படும்.",
+    "label": "suspicious",
+    "language": "ta",
+    "category": "advance_fee",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-239",
+    "text": "Security hold: Confirm CVV and OTP on http://bit.ly/instant-loan-999-syn immediately to prevent loan cancellation today.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "otp_request",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-240",
+    "text": "Reminder: Monthly electricity bill of Rs.6,750 for consumer number 4821456 is generated and due on 28 Dec 2026.",
+    "label": "benign",
+    "language": "en",
+    "category": "benign_other",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-241",
+    "text": "Welcome to online banking. Review your Key Fact Statement carefully for interest rate, APR, and late payment fee terms before signing any loan agreement.",
+    "label": "benign",
+    "language": "en",
+    "category": "general_bank",
+    "split": "train",
+    "synthetic": true
+  },
+  {
+    "id": "SYN-242",
+    "text": "HDFC-KYC Verify: Update PAN to unlock Rs.1,50,000 pre-approved overdraft. Open http://bajaj-quick-money.tk/disburse?token=123 immediately.",
+    "label": "suspicious",
+    "language": "en",
+    "category": "impersonation_url",
+    "split": "val",
+    "synthetic": true
+  }
+]
