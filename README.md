@@ -5,8 +5,8 @@
   <p>HACKDAY 2.0 · Official Problem ID: <code>FIN07</code> · Track: FinTech for Social Good</p>
 </div>
 
-> **Live Deployment URL:** `[Pending Vercel deployment — configure after GitHub push]`  
-> **GitHub Repository:** `https://github.com/Vetrivel115/kadan-kavalan-ai`
+> **Live Deployment URL:** https://kadan-kavalan-ai.vercel.app/  
+> **GitHub Repository:** https://github.com/Vetrivel115/kadan-kavalan-ai
 
 ---
 
