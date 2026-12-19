@@ -70,6 +70,7 @@ export function ScreenshotScannerPage() {
   const [ocrLang, setOcrLang] = useState<'eng' | 'tam+eng'>('eng');
   const [ocrRunning, setOcrRunning] = useState(false);
   const [ocrProgress, setOcrProgress] = useState(0);
+  const [ocrStage, setOcrStage] = useState('');
   const [ocrConfidence, setOcrConfidence] = useState<number | null>(null);
   const [ocrError, setOcrError] = useState<string | null>(null);
   const [extractedText, setExtractedText] = useState('');
@@ -78,15 +79,26 @@ export function ScreenshotScannerPage() {
   const runLocalOcr = async (dataUrl: string) => {
     setOcrRunning(true);
     setOcrProgress(5);
+    setOcrStage('Starting local OCR engine...');
     setOcrError(null);
     setOcrConfidence(null);
+    setExtractedText('');
     setScanResult(null);
 
     try {
+      const origin = typeof window !== 'undefined' ? window.location.origin : '';
       const worker = await createWorker(ocrLang, 1, {
+        workerPath: `${origin}/tesseract/worker.min.js`,
+        corePath: `${origin}/tesseract/core`,
+        langPath: `${origin}/tesseract/lang`,
+        gzip: false,
+        workerBlobURL: false,
         logger: (m) => {
-          if (m.status === 'recognizing text' && typeof m.progress === 'number') {
-            setOcrProgress(Math.max(10, Math.round(m.progress * 100)));
+          if (m.status) {
+            setOcrStage(m.status);
+          }
+          if (typeof m.progress === 'number') {
+            setOcrProgress(Math.max(8, Math.round(m.progress * 100)));
           }
         },
       });
@@ -107,13 +119,15 @@ export function ScreenshotScannerPage() {
         });
         setScanResult(analysis);
       }
-    } catch {
+    } catch (err) {
+      const detail = err instanceof Error ? err.message : 'Unexpected OCR worker error';
       setOcrError(
-        'Local OCR language pack could not be loaded (offline mode or strict CSP blocks CDN traineddata). You can still manually type or paste the screenshot text below to analyze locally.'
+        `Local OCR failed (${detail}). You can still manually type or paste the screenshot text below to analyze locally.`
       );
       setOcrConfidence(null);
     } finally {
       setOcrRunning(false);
+      setOcrStage('');
       setOcrProgress(100);
     }
   };
@@ -210,7 +224,7 @@ export function ScreenshotScannerPage() {
           {ocrRunning && (
             <div className="space-y-1.5">
               <div className="flex justify-between text-xs font-medium text-slate-700">
-                <span>Extracting text locally...</span>
+                <span className="capitalize">{ocrStage || 'Extracting text locally...'}</span>
                 <span>{ocrProgress}%</span>
               </div>
               <div className="h-2 overflow-hidden rounded-full bg-slate-200">
