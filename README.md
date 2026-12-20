@@ -144,8 +144,8 @@ docker compose up --build
 
 ## Team / Contributors
 
-- `[Contributor Name 1 — Role]`
-- `[Contributor Name 2 — Role]`
+- Vetrivel K — Developer
+- Nathiya G — Developer
 
 ## License
 
